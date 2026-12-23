@@ -4,7 +4,6 @@ in vec2 posAttr;
 uniform vec2 mandelPos;
 uniform float fScale;
 uniform int granularity;
-in int gl_VertexID;
 out float texCoord;
 uniform float texOffset;
 

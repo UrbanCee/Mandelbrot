@@ -5,6 +5,7 @@ in vec2 fracCoord;
 noperspective out vec2 c;
 
 
+
 void main()
 {
     c = fracCoord;
